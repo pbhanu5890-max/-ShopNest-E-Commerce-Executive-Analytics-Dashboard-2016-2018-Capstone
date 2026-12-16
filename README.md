@@ -1,4 +1,4 @@
-# 🛒 ShopNest E-Commerce Executive Analytics Dashboard (2016–2018)
+# 🛒 ShopNest E-Commerce Executive Analytics Dashboard (2016–2018) PBIX in releases.
 
 🛒 ShopNest E-Commerce Executive Analytics Dashboard (2016–2018)
 
