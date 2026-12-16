@@ -1,0 +1,2 @@
+# -ShopNest-E-Commerce-Executive-Analytics-Dashboard-2016-2018-Capstone
+An end-to-end Business Intelligence solution analyzing **100K+ e-commerce orders** across the **ShopNest Store (2016–2018)**. Designed with a modern glassmorphic executive UI, this dashboard tracks revenue scaling, last-mile delivery efficiency, payment preferences, customer satisfaction ratings, and regional demand across Brazil.
